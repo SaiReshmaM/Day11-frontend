@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 /* :root {
+=======
+:root {
+>>>>>>> 27104da84a4d884062be5cd381ef32756a738146
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -108,4 +112,8 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+<<<<<<< HEAD
 } */
+=======
+}
+>>>>>>> 27104da84a4d884062be5cd381ef32756a738146

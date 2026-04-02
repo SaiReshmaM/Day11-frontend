@@ -1,5 +1,6 @@
 {
   "name": "frontend",
+<<<<<<< HEAD
   "version": "0.0.0",
   "private": true,
   "description": "<<<<<<< HEAD\r # Day11-\r =======\r # React + Vite",
@@ -15,6 +16,11 @@
   "author": "",
   "type": "module",
   "main": "eslint.config.js",
+=======
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+>>>>>>> 27104da84a4d884062be5cd381ef32756a738146
   "scripts": {
     "dev": "vite",
     "build": "vite build",
